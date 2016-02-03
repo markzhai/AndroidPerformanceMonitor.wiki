@@ -1,7 +1,7 @@
 Welcome to the blockcanary wiki!
 
-# Q&A
+## Q&A
 
-# CHANGELOG
+## CHANGELOG
 
-# ROADMAP
+## ROADMAP
